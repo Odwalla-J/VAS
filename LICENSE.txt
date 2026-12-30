@@ -1,0 +1,14 @@
+VAS
+Copyright (c) 2026 Odwalla-J. All rights reserved.
+
+You may download and play this game free of charge, and share videos and
+screenshots of it.
+
+Without written permission you may not:
+- sell it, or charge money for access to it;
+- redistribute it, in whole or in part;
+- modify it, or reuse its contents in other works.
+
+The game is provided as is, without warranty of any kind.
+
+Parts made by others are covered by their own licenses: see THIRD-PARTY.txt.
