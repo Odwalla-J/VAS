@@ -24,7 +24,9 @@ Always start the game with VAS.exe. It looks for a new version, says how large i
 
 One player presses HOST and gives the room code to the others, who type it in and press JOIN. The host picks the map and the mode: free for all, Team Deathmatch or King of the Hill. If somebody cannot get in, let another player host; turning a VPN off helps.
 
-**King of the Hill:** a cargo drone lands somewhere on the map under a shield. Get close and hold E (Y on a controller) to hack him. Once the shield falls, the side that hacked him stays near to collect his cargo, and everyone else tries to destroy him. He carries 120, and 240 wins, so two full deliveries.
+**King of the Hill:** a cargo drone lands somewhere on the map under a shield. Get close and hold E (Y on a controller) to hack him. Once the shield falls, the side that hacked him stays near to collect his cargo, and everyone else tries to destroy him. He carries 120, and 240 wins, so two full deliveries. A beacon on your front glass shows where he lands.
+
+**Ground Zero:** the map with the lake of molten metal. Standing in it overheats your guns in about five seconds.
 
 | Key | |
 |---|---|
