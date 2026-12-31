@@ -38,6 +38,26 @@ One player presses HOST and gives the room code to the others, who type it in an
 | H | List of keys |
 | Esc twice | Back to the launcher |
 
+### Controller
+
+Any Xbox-type (XInput) controller works, and so do PlayStation and Switch pads and the Steam Deck. Plug it in and press a button: the menus, the on-screen keyboard and the game all follow it.
+
+| Controller | |
+|---|---|
+| Left stick, right stick | Move, aim |
+| RT / LT | Right-hand / left-hand weapon |
+| LB, or click the left stick | Boost |
+| A | Hover, press buttons in menus |
+| B | Turn about; with the left stick sideways, dodge |
+| X, Y | Reload (Scrapper, Ram), next target |
+| RB | Special move |
+| Click the right stick | Zoom (Lynx) |
+| D-pad left / right, up | Another mech, heat vision (Lynx) |
+| D-pad down | List of buttons; there you also set aiming speed, up-down direction and vibration |
+| View, Menu twice | Scoreboard, back to the launcher |
+
+On a Steam Deck, choose a **Gamepad** layout in Steam's controller settings for VAS, not a keyboard-and-mouse one.
+
 ## How players find each other
 
 The game connects the players' PCs directly, so players in a room can see each other's internet address. It asks a public Google or Cloudflare server for your address and passes it on, encrypted with the room code, through public message servers (EMQX, HiveMQ, Mosquitto).
