@@ -22,7 +22,7 @@ Always start the game with VAS.exe. It looks for a new version, says how large i
 
 ## Play
 
-One player presses HOST and gives the room code to the others, who type it in and press JOIN. If somebody cannot get in, let another player host; turning a VPN off helps.
+One player presses HOST and gives the room code to the others, who type it in and press JOIN. The host picks the map and the mode: free for all or Team Deathmatch. If somebody cannot get in, let another player host; turning a VPN off helps.
 
 | Key | |
 |---|---|
@@ -32,7 +32,7 @@ One player presses HOST and gives the room code to the others, who type it in an
 | Shift + A or D, Shift + S | Dodge, turn about |
 | Space | Hover |
 | F | Special move |
-| E, R, Tab | Next target, reload (Scrapper), scoreboard |
+| E, R, Tab | Next target, reload (Scrapper, Ram), scoreboard |
 | Z, V | Zoom, heat vision (Lynx) |
 | M or 1 to 6 | Another mech, from your next respawn |
 | H | List of keys |
