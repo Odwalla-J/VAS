@@ -22,7 +22,9 @@ Always start the game with VAS.exe. It looks for a new version, says how large i
 
 ## Play
 
-One player presses HOST and gives the room code to the others, who type it in and press JOIN. The host picks the map and the mode: free for all or Team Deathmatch. If somebody cannot get in, let another player host; turning a VPN off helps.
+One player presses HOST and gives the room code to the others, who type it in and press JOIN. The host picks the map and the mode: free for all, Team Deathmatch or King of the Hill. If somebody cannot get in, let another player host; turning a VPN off helps.
+
+**King of the Hill:** a cargo drone lands somewhere on the map under a shield. Get close and hold E (Y on a controller) to hack him. Once the shield falls, the side that hacked him stays near to collect his cargo, and everyone else tries to destroy him. He carries 120, and 240 wins, so two full deliveries.
 
 | Key | |
 |---|---|
@@ -32,7 +34,7 @@ One player presses HOST and gives the room code to the others, who type it in an
 | Shift + A or D, Shift + S | Dodge, turn about |
 | Space | Hover |
 | F | Special move |
-| E, R, Tab | Next target, reload (Scrapper, Ram), scoreboard |
+| E, R, Tab | Next target (near the drone: hold to hack), reload (Scrapper, Ram), scoreboard |
 | Z, V | Zoom, heat vision (Lynx) |
 | M or 1 to 6 | Another mech, from your next respawn |
 | H | List of keys |
@@ -49,7 +51,7 @@ Any Xbox-type (XInput) controller works, and so do PlayStation and Switch pads a
 | LB, or click the left stick | Boost |
 | A | Hover, press buttons in menus |
 | B | Turn about; with the left stick sideways, dodge |
-| X, Y | Reload (Scrapper, Ram), next target |
+| X, Y | Reload (Scrapper, Ram), next target (near the drone: hold to hack) |
 | RB | Special move |
 | Click the right stick | Zoom (Lynx) |
 | D-pad left / right, up | Another mech, heat vision (Lynx) |
